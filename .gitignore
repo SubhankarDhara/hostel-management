@@ -1,0 +1,8 @@
+# Build & dependency artifacts
+backend/target/
+backend/.env
+frontend/dist/
+frontend/node_modules/
+frontend/.angular/
+*.log
+.DS_Store
